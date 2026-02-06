@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Resources - Hot Beans Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Skip to main content link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon"><img src="Assets/Icons/hotbeanslogo.png" alt="Hot Beans Web"></span>
+                <h1>Hot Beans Web</h1>
+            </div>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu">
+                <span class="hamburger"></span>
+            </label>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="jobs.html">Jobs</a></li>
+                <li><a href="apply.html">Apply Now</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><button id="darkModeToggle" class="dark-mode-btn" aria-label="Toggle dark mode"><img src="Assets/Icons/icons8-moon-50.png" alt="Dark Mode"></button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" id="main-content" tabindex="-1">
+        <div class="container">
+            <h1>Learning Resources</h1>
+            <p>Helpful guides and materials to support your development journey</p>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="resources-section">
+        <div class="container">
+            
+            <!-- Frontend Resources -->
+            <div class="resource-category">
+                <h2><img src="Assets/Icons/icons8-sun-48.png" alt=""> Frontend Development</h2>
+                <div class="resource-grid">
+                    <div class="resource-card">
+                        <h3>HTML Basics</h3>
+                        <p>Learn the fundamentals of HTML structure and semantic markup.</p>
+                        <ul class="resource-topics">
+                            <li>HTML5 structure</li>
+                            <li>Semantic elements</li>
+                            <li>Forms and inputs</li>
+                            <li>Accessibility basics</li>
+                        </ul>
+                        <a href="#" class="resource-link">Learn More →</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>CSS Styling</h3>
+                        <p>Master responsive design and modern CSS techniques.</p>
+                        <ul class="resource-topics">
+                            <li>CSS Grid and Flexbox</li>
+                            <li>Responsive Design</li>
+                            <li>Animations</li>
+                            <li>CSS Preprocessors</li>
+                        </ul>
+                        <a href="#" class="resource-link">Learn More →</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>JavaScript Essentials</h3>
+                        <p>Build your JavaScript skills from basics to advanced concepts.</p>
+                        <ul class="resource-topics">
+                            <li>Variables and functions</li>
+                            <li>DOM manipulation</li>
+                            <li>Async/Await</li>
+                            <li>Modern ES6+ syntax</li>
+                        </ul>
+                        <a href="#" class="resource-link">Learn More →</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>React Framework</h3>
+                        <p>Learn React for building interactive user interfaces.</p>
+                        <ul class="resource-topics">
+                            <li>Components and JSX</li>
+                            <li>Hooks and State</li>
+                            <li>Routing</li>
+                            <li>State Management</li>
+                        </ul>
+                        <a href="#" class="resource-link">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Backend Resources -->
+            <div class="resource-category">
+                <h2><img src="Assets/Icons/icons8-rocket-96.png" alt=""> Backend Development</h2>
+                <div class="resource-grid">
+                    <div class="resource-card">
+                        <h3>Node.js & Express</h3>
+                        <p>Build server-side applications with Node.js and Express.</p>
+                        <ul class="resource-topics">
+                            <li>Server setup</li>
+                            <li>Routing</li>
+                            <li>Middleware</li>
+                            <li>REST APIs</li>
+                        </ul>
+                        <a href="#" class="resource-link">Learn More →</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Database Design</h3>
+                        <p>Master database concepts and SQL queries.</p>
+                        <ul class="resource-topics">
+                            <li>Relational databases</li>
+                            <li>SQL fundamentals</li>
+                            <li>NoSQL databases</li>
+                            <li>Data modeling</li>
+                        </ul>
+                        <a href="#" class="resource-link">Learn More →</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>API Development</h3>
+                        <p>Design and implement robust RESTful APIs.</p>
+                        <ul class="resource-topics">
+                            <li>REST principles</li>
+                            <li>Authentication</li>
+                            <li>Error handling</li>
+                            <li>API documentation</li>
+                        </ul>
+                        <a href="#" class="resource-link">Learn More →</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Python & Django</h3>
+                        <p>Build web applications with Python and Django framework.</p>
+                        <ul class="resource-topics">
+                            <li>Python basics</li>
+                            <li>Django models</li>
+                            <li>Views and URLs</li>
+                            <li>ORM usage</li>
+                        </ul>
+                        <a href="#" class="resource-link">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DevOps & Tools -->
+            <div class="resource-category">
+                <h2><img src="Assets/Icons/icons8-target-48.png" alt=""> DevOps & Tools</h2>
+                <div class="resource-grid">
+                    <div class="resource-card">
+                        <h3>Git & Version Control</h3>
+                        <p>Master Git for collaboration and version management.</p>
+                        <ul class="resource-topics">
+                            <li>Git basics</li>
+                            <li>Branching strategies</li>
+                            <li>Merging and conflicts</li>
+                            <li>GitHub workflows</li>
+                        </ul>
+                        <a href="#" class="resource-link">Learn More →</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Docker & Containers</h3>
+                        <p>Learn containerization with Docker.</p>
+                        <ul class="resource-topics">
+                            <li>Docker basics</li>
+                            <li>Images and containers</li>
+                            <li>Docker Compose</li>
+                            <li>Registry usage</li>
+                        </ul>
+                        <a href="#" class="resource-link">Learn More →</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Cloud Platforms</h3>
+                        <p>Deploy and manage applications on AWS and Azure.</p>
+                        <ul class="resource-topics">
+                            <li>AWS EC2 & S3</li>
+                            <li>Azure App Service</li>
+                            <li>Cloud storage</li>
+                            <li>Deployment strategies</li>
+                        </ul>
+                        <a href="#" class="resource-link">Learn More →</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>CI/CD Pipelines</h3>
+                        <p>Automate testing and deployment processes.</p>
+                        <ul class="resource-topics">
+                            <li>GitHub Actions</li>
+                            <li>Jenkins</li>
+                            <li>Automated testing</li>
+                            <li>Deployment automation</li>
+                        </ul>
+                        <a href="#" class="resource-link">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soft Skills & Career -->
+            <div class="resource-category">
+                <h2><img src="Assets/Icons/icons8-chart-48.png" alt=""> Career Development</h2>
+                <div class="resource-grid">
+                    <div class="resource-card">
+                        <h3>Interview Preparation</h3>
+                        <p>Prepare for technical interviews and land your dream job.</p>
+                        <ul class="resource-topics">
+                            <li>Coding challenges</li>
+                            <li>System design</li>
+                            <li>Behavioral questions</li>
+                            <li>Portfolio tips</li>
+                        </ul>
+                        <a href="#" class="resource-link">Learn More →</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Code Quality</h3>
+                        <p>Write clean, maintainable, professional code.</p>
+                        <ul class="resource-topics">
+                            <li>SOLID principles</li>
+                            <li>Design patterns</li>
+                            <li>Code reviews</li>
+                            <li>Testing best practices</li>
+                        </ul>
+                        <a href="#" class="resource-link">Learn More →</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Soft Skills</h3>
+                        <p>Develop communication and teamwork abilities.</p>
+                        <ul class="resource-topics">
+                            <li>Communication</li>
+                            <li>Problem solving</li>
+                            <li>Time management</li>
+                            <li>Team collaboration</li>
+                        </ul>
+                        <a href="#" class="resource-link">Learn More →</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Continuous Learning</h3>
+                        <p>Stay current with industry trends and new technologies.</p>
+                        <ul class="resource-topics">
+                            <li>Tech blogs & podcasts</li>
+                            <li>Online courses</li>
+                            <li>Conferences & webinars</li>
+                            <li>Community involvement</li>
+                        </ul>
+                        <a href="#" class="resource-link">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Apply Your Knowledge?</h2>
+            <p>Start your career at Hot Beans Web today</p>
+            <a href="apply.html" class="cta-button">Apply Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Hot Beans Web</h4>
+                    <p>A dynamic web development company creating innovative digital solutions.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="jobs.html">Jobs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: careers@hotbeansweb.com</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hot Beans Web. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

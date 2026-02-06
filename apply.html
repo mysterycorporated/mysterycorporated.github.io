@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Now - Hot Beans Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Skip to main content link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon"><img src="Assets/Icons/hotbeanslogo.png" alt="Hot Beans Web"></span>
+                <h1>Hot Beans Web</h1>
+            </div>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu">
+                <span class="hamburger"></span>
+            </label>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="jobs.html">Jobs</a></li>
+                <li><a href="apply.html">Apply Now</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><button id="darkModeToggle" class="dark-mode-btn" aria-label="Toggle dark mode"><img src="Assets/Icons/icons8-moon-50.png" alt="Dark Mode"></button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" id="main-content" tabindex="-1">
+        <div class="container">
+            <h1>Apply for a Position</h1>
+            <p>Take the first step in your Hot Beans Web journey</p>
+        </div>
+    </section>
+
+    <!-- Application Form Section -->
+    <section class="apply-section">
+        <div class="container">
+            <div class="form-container">
+                <div id="formErrors" class="form-errors" style="display: none;"></div>
+                <div id="successMessage" class="success-message" style="display: none;">
+                    <h3>✓ Application Submitted Successfully!</h3>
+                    <p>Thank you for your application. We'll review it and get back to you within 5-7 business days.</p>
+                </div>
+
+                <form id="applicationForm" action="https://formspree.io/f/mreqoopk" method="POST" novalidate aria-describedby="formErrors">
+                    <!-- Personal Information -->
+                    <fieldset>
+                        <legend>Personal Information</legend>
+                        
+                        <div class="form-group">
+                            <label for="fullName">Full Name <span aria-label="required">*</span></label>
+                            <input type="text" id="fullName" name="fullName" required aria-required="true">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="address">Address <span aria-label="required">*</span></label>
+                            <textarea id="address" name="address" rows="2" required aria-required="true" placeholder="Enter your full address"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number <span aria-label="required">*</span></label>
+                            <input type="tel" id="phone" name="phone" required aria-required="true">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address <span aria-label="required">*</span></label>
+                            <input type="email" id="email" name="email" required aria-required="true">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="dob">Date of Birth <span aria-label="optional">(Optional)</span></label>
+                            <input type="date" id="dob" name="dob">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="ni">National Insurance Number <span aria-label="optional">(Optional)</span></label>
+                            <input type="text" id="ni" name="ni" placeholder="e.g., AB 12 34 56 C">
+                        </div>
+                    </fieldset>
+
+                    <!-- Job Details -->
+                    <fieldset>
+                        <legend>Job Details</legend>
+
+                        <div class="form-group">
+                            <label for="position">Position Applied For <span aria-label="required">*</span></label>
+                            <select id="position" name="position" required aria-required="true">
+                                <option value="">-- Select a position --</option>
+                                <option value="Junior Frontend Developer">Junior Frontend Developer</option>
+                                <option value="Backend Developer">Backend Developer</option>
+                                <option value="Full Stack Developer">Full Stack Developer</option>
+                                <option value="UI/UX Designer">UI/UX Designer</option>
+                                <option value="DevOps Engineer">DevOps Engineer</option>
+                                <option value="Intern - Web Development">Intern - Web Development</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="referenceNumber">Reference Number <span aria-label="optional">(Optional)</span></label>
+                            <input type="text" id="referenceNumber" name="referenceNumber" placeholder="If provided in job listing">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="availability">Availability/Start Date <span aria-label="required">*</span></label>
+                            <input type="date" id="availability" name="availability" required aria-required="true">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="employmentType">Type of Employment <span aria-label="required">*</span></label>
+                            <select id="employmentType" name="employmentType" required aria-required="true">
+                                <option value="">-- Select employment type --</option>
+                                <option value="Full-time">Full-time</option>
+                                <option value="Part-time">Part-time</option>
+                                <option value="Temporary">Temporary</option>
+                                <option value="Contract">Contract</option>
+                            </select>
+                        </div>
+                    </fieldset>
+
+                    <!-- Education & Qualifications -->
+                    <fieldset>
+                        <legend>Education & Qualifications</legend>
+
+                        <div class="form-group">
+                            <label for="education">School/College/University Name <span aria-label="required">*</span></label>
+                            <textarea id="education" name="education" rows="3" required aria-required="true" placeholder="List all educational institutions attended with dates and qualifications obtained"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="certifications">Professional Certifications <span aria-label="optional">(Optional)</span></label>
+                            <textarea id="certifications" name="certifications" rows="3" placeholder="List any professional or vocational certifications (e.g., CompTIA, AWS, etc.)"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <!-- Employment History -->
+                    <fieldset>
+                        <legend>Employment History</legend>
+
+                        <div class="form-group">
+                            <label for="employmentHistory">Previous Employment <span aria-label="required">*</span></label>
+                            <textarea id="employmentHistory" name="employmentHistory" rows="5" required aria-required="true" placeholder="List your previous employers, job titles, dates of employment, key responsibilities, and reasons for leaving (most recent first)"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <!-- Skills & Competencies -->
+                    <fieldset>
+                        <legend>Skills & Competencies</legend>
+
+                        <div class="form-group">
+                            <label for="technicalSkills">Technical Skills <span aria-label="required">*</span></label>
+                            <textarea id="technicalSkills" name="technicalSkills" rows="3" required aria-required="true" placeholder="e.g., JavaScript, React, Python, SQL, etc."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="softSkills">Soft Skills <span aria-label="required">*</span></label>
+                            <textarea id="softSkills" name="softSkills" rows="3" required aria-required="true" placeholder="e.g., teamwork, leadership, communication, problem-solving, etc."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="computerSkills">Computer Skills <span aria-label="optional">(Optional)</span></label>
+                            <textarea id="computerSkills" name="computerSkills" rows="2" placeholder="e.g., Microsoft Office, Adobe Suite, etc."></textarea>
+                        </div>
+                    </fieldset>
+
+                    <!-- References -->
+                    <fieldset>
+                        <legend>References</legend>
+
+                        <div class="form-group">
+                            <label for="references">References <span aria-label="required">*</span></label>
+                            <textarea id="references" name="references" rows="4" required aria-required="true" placeholder="Provide at least 2 references with their name, relationship to you, job title, company, phone number, and email address. Can they be contacted before an interview?"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <!-- CV Upload -->
+                    <fieldset>
+                        <legend>Curriculum Vitae</legend>
+
+                        <div class="form-group">
+                            <label for="cv">Upload your CV <span aria-label="required">*</span></label>
+                            <p class="file-info">Accepted formats: PDF, DOC, DOCX (Max 5MB)</p>
+                            <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx" required aria-required="true" aria-describedby="cv-help">
+                            <span id="cv-help" class="file-help-text">Please upload a PDF or Word document</span>
+                        </div>
+                    </fieldset>
+
+                    <!-- Supporting Statement -->
+                    <fieldset>
+                        <legend>Supporting Statement</legend>
+
+                        <div class="form-group">
+                            <label for="supportingStatement">Why are you suitable for this role? <span aria-label="required">*</span></label>
+                            <textarea id="supportingStatement" name="supportingStatement" rows="5" required aria-required="true" placeholder="Explain your suitability for the role, key strengths, relevant experience, and what excites you about this opportunity with Hot Beans Web"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <!-- Terms & Conditions -->
+                    <fieldset>
+                        <legend>Agreement</legend>
+
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="terms" name="terms" required aria-required="true">
+                            <label for="terms">I confirm that the information provided is accurate and complete. I understand my information will be used for recruitment purposes <span aria-label="required">*</span></label>
+                        </div>
+                    </fieldset>
+
+                    <!-- Submit Button -->
+                    <div class="form-group">
+                        <button type="submit" class="cta-button" aria-label="Submit your application">Submit Application</button>
+                        <a href="jobs.html" class="secondary-button">Back to Jobs</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Hot Beans Web</h4>
+                    <p>A dynamic web development company creating innovative digital solutions.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="jobs.html">Jobs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: careers@hotbeansweb.com</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hot Beans Web. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
